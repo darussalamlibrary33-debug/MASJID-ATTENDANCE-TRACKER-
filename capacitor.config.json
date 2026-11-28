@@ -1,0 +1,14 @@
+{
+  "appId": "com.darussalam.masjid",
+  "appName": "Darussalam Portal",
+  "webDir": "www",
+  "server": {
+    "url": "https://script.google.com/macros/s/AKfycbx9G-Ug01LewXgBlwIHT4TSN_2-FN25SoC_9U-VD3HrQdslEdyfFQy4N7iIvV8fRpDSGw/exec",
+    "cleartext": true,
+    "allowNavigation": [
+      "script.google.com",
+      "*.googleusercontent.com",
+      "accounts.google.com"
+    ]
+  }
+}
